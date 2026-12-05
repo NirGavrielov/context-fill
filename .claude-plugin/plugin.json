@@ -1,0 +1,1 @@
+{ "name": "context-fill", "version": "0.2.0", "description": "Shows how full the session's context window is, above the prompt, colored by fill", "types": "./types/index.d.ts" }

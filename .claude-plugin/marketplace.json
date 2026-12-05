@@ -1,0 +1,5 @@
+{
+  "name": "context-fill",
+  "owner": { "name": "NirGavrielov" },
+  "plugins": [{ "name": "context-fill", "source": "./" }]
+}
